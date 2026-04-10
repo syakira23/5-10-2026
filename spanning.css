@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #dbeafe, #bfdbfe);
+}
+
+/* HP */
+.container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Box utama */
+.box {
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+
+.box:hover {
+  transform: scale(1.05);
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) {
+  .container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .ketua {
+    grid-column: span 4;
+  }
+
+  .wakil {
+    grid-column: span 4;
+  }
+
+  .sekretaris {
+    grid-column: span 2;
+  }
+
+  .bendahara {
+    grid-column: span 2;
+  }
+}
+
+/* Desktop */
+@media screen and (min-width: 1200px) {
+  .container {
+    grid-template-columns: repeat(8, 1fr);
+  }
+
+  .ketua {
+    grid-column: span 8;
+  }
+
+  .wakil {
+    grid-column: span 8;
+  }
+
+  .sekretaris {
+    grid-column: span 4;
+  }
+
+  .bendahara {
+    grid-column: span 4;
+  }
+}
